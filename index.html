@@ -48,20 +48,55 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Noé Giglio",
-    "jobTitle": "Head of Growth",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "The Big Whale",
-      "url": "https://www.thebigwhale.io/"
-    },
-    "url": "https://noegiglio.com",
-    "knowsAbout": ["Digital Assets", "Institutional Finance", "Strategic Partnerships", "Crypto Markets", "Market Intelligence"],
-    "sameAs": [
-      "https://www.linkedin.com/in/noe-giglio/",
-      "https://x.com/stablenoe",
-      "https://www.crunchbase.com/person/no%C3%A9-giglio"
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://noegiglio.com/#profilepage",
+        "url": "https://noegiglio.com/",
+        "name": "Noé Giglio — Head of Growth & Digital Assets",
+        "inLanguage": "en-GB",
+        "isPartOf": { "@id": "https://noegiglio.com/#website" },
+        "mainEntity": { "@id": "https://noegiglio.com/#person" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://noegiglio.com/#website",
+        "url": "https://noegiglio.com/",
+        "name": "Noé Giglio",
+        "inLanguage": "en-GB",
+        "publisher": { "@id": "https://noegiglio.com/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://noegiglio.com/#person",
+        "name": "Noé Giglio",
+        "givenName": "Noé",
+        "familyName": "Giglio",
+        "url": "https://noegiglio.com/",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://noegiglio.com/images/portrait.webp",
+          "caption": "Portrait of Noé Giglio"
+        },
+        "description": "Head of Growth at The Big Whale, building institutional partnerships at the intersection of finance and digital assets across European markets.",
+        "jobTitle": "Head of Growth",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "The Big Whale",
+          "url": "https://www.thebigwhale.io/",
+          "description": "Market intelligence provider for digital finance, serving 150+ financial institutions."
+        },
+        "workLocation": {
+          "@type": "Place",
+          "address": { "@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB" }
+        },
+        "knowsAbout": ["Digital Assets", "Institutional Finance", "Strategic Partnerships", "Crypto Markets", "Market Intelligence"],
+        "sameAs": [
+          "https://www.linkedin.com/in/noe-giglio/",
+          "https://x.com/stablenoe",
+          "https://www.crunchbase.com/person/no%C3%A9-giglio"
+        ]
+      }
     ]
   }
   </script>
